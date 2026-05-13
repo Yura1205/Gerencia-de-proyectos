@@ -1,0 +1,15 @@
+# Node
+node_modules/
+
+# Flutter
+.build/
+.dart_tool/
+
+# Python
+__pycache__/
+
+# Git internos
+**/.git
+
+# Archivos pesados opcionales
+*.bak
